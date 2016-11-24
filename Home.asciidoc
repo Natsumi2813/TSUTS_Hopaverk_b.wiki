@@ -1,7 +1,18 @@
-Welcome to the TSUTS_Hopaverk_b wiki!
+----
+Velkomin í TSUTS_Hopaverk_b wiki!
 
-Kristján = vefsíðu hannari
+Þetta Wiki er um hópaverkefni B í Vefsíðuhönnun gert af Alberti, Helga og Kristjáni.
+Við erum að fjalla um leik sem heitir "The Elder Scrolls V: Skyrim". Það er fimmti leikurinn í Elder Scrolls seríunni og sá allra vinsælasti af þeim öllum. Þú getur lesið meira um hann í vefsíðuverkefninu.
 
-Helgi = grun wiki gerðar maður og hugmynda gefari
+----
 
-Albert = minecraft spilari og skyrim quiz spilari
+
+____
+*_#Roles:#_*
+
+* Kristján = vefsíðu hannari
+
+* Helgi = grunn wiki gerðar maður og hugmynda gefari
+
+* Albert = minecraft spilari og skyrim quiz spilari
+____
