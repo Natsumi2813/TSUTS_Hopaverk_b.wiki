@@ -1,5 +1,5 @@
 ----
-Velkomin í TSUTS_Hopaverk_b wiki!
+# Velkomin í TSUTS_Hopaverk_b wiki!
 
 Þetta Wiki er um hópaverkefni B í Vefsíðuhönnun gert af Alberti, Helga og Kristjáni.
 Við erum að fjalla um leik sem heitir "The Elder Scrolls V: Skyrim". Það er fimmti leikurinn í Elder Scrolls seríunni og sá allra vinsælasti af þeim öllum. Þú getur lesið meira um hann í vefsíðuverkefninu.
@@ -8,7 +8,7 @@ Við erum að fjalla um leik sem heitir "The Elder Scrolls V: Skyrim". Það er 
 
 
 
-Roles:
+###***Roles:***
 
 * Kristján = vefsíðu hannari
 
