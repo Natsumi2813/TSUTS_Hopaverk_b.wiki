@@ -7,12 +7,11 @@ Við erum að fjalla um leik sem heitir "The Elder Scrolls V: Skyrim". Það er 
 ----
 
 
-____
-*_#Roles:#_*
+
+Roles:
 
 * Kristján = vefsíðu hannari
 
 * Helgi = grunn wiki gerðar maður og hugmynda gefari
 
 * Albert = minecraft spilari og skyrim quiz spilari
-____
