@@ -1,1 +1,1 @@
-![](https://openclipart.org/image/2400px/svg_to_png/36871/Slurp-black.png)
+![](http://art.ngfiles.com/images/105000/105769_captain-ben_blargh.gif)![](https://openclipart.org/image/2400px/svg_to_png/36871/Slurp-black.png)
