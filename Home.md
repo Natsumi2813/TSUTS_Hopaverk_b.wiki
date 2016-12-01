@@ -6,7 +6,12 @@ Við erum að fjalla um leik sem heitir "The Elder Scrolls V: Skyrim". Það er 
 
 ----
 
-
+###***Verkáætlun:***
+ * Klára ritgerðina í fyrstu viku
+ * Klára vefsíðuna í annarri viku
+ * Að halda öllum vinnandi í sínum part af verkefninu
+ * Að fá Helga til að læra á git fyrir enda verkefnisins
+ 
 
 ###***Roles:***
 
@@ -15,3 +20,5 @@ Við erum að fjalla um leik sem heitir "The Elder Scrolls V: Skyrim". Það er 
 * Helgi = grunn wiki gerðar maður og hugmynda gefari
 
 * Albert = minecraft spilari og skyrim quiz spilari
+
+
