@@ -11,14 +11,14 @@ Við erum að fjalla um leik sem heitir "The Elder Scrolls V: Skyrim". Það er 
  * Klára vefsíðuna í annarri viku
  * Að halda öllum vinnandi í sínum part af verkefninu
  * Að fá Helga til að læra á git fyrir enda verkefnisins
- 
+***
 ###Upplýsingar um Skyrim:
     • Gefin út 11.11.2011
     • Miðað að fólki á aldrinum 16-30 en er spilaður af fólki á öllum aldri.
     • 
     •
     •
-
+***
 ###Mætingar:
     Tími1:
     Tími2:
