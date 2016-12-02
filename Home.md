@@ -18,7 +18,12 @@ Við erum að fjalla um leik sem heitir "The Elder Scrolls V: Skyrim". Það er 
     • 
     •
     •
- 
+
+###Mætingar:
+    Tími1:
+    Tími2:
+    Tími3:
+    Tími4:
 
 ###***Roles:***
 
