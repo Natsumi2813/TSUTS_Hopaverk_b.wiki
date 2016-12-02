@@ -14,7 +14,7 @@ Við erum að fjalla um leik sem heitir "The Elder Scrolls V: Skyrim". Það er 
  
 ###Upplýsingar um Skyrim:
     • Gefin út 11.11.2011
-    • Miðað að fólki 16-30 en er spilaður af fólki á öllum aldri.
+    • Miðað að fólki á aldrinum 16-30 en er spilaður af fólki á öllum aldri.
     • 
     •
     •
