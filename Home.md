@@ -19,7 +19,8 @@ Ritgerðin var skrifuð á Íslensku
     • Miðað að fólki á aldrinum 16-30 en er spilaður af fólki á öllum aldri.
     • Leikurinn er flokkaður sem "Action Role Playing Game"
     • Skyrim vann 4 "goty" vinninga sem þýðir "game of the year" eða leikur ársins.
-    • Stærstu baksögu (Lore) í tölvuleik og líklega annað sæti af öllum sögum (Star Wars nr1 auðvitað).
+    • Stærstu baksögu (Lore) í tölvuleik og líklega annað sæti
+      af öllum sögum (Star Wars nr1 auðvitað).
     • 
 ***
 
