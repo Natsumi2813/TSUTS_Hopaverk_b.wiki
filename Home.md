@@ -24,7 +24,7 @@ Ritgerðin var skrifuð á Íslensku
     • 
 ***
 
-###Mætingar [M] = Mættur [V] = Veikur: 
+###Mætingar [M] = Mættur | [V] = Veikur: 
     Tími1: Albert [M] - Kristján [M] - Helgi [M]
     Tími2: Albert [M] - Kristján [M] - Helgi [M]
     Tími3: Albert [M] - Kristján [M] - Helgi [M]
