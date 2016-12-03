@@ -3,6 +3,7 @@
 
 Þetta Wiki er um hópaverkefni B í Vefsíðuhönnun gert af Alberti, Helga og Kristjáni.
 Við erum að fjalla um leik sem heitir "The Elder Scrolls V: Skyrim". Það er fimmti leikurinn í Elder Scrolls seríunni og sá allra vinsælasti af þeim öllum. Þú getur lesið meira um hann í vefsíðuverkefninu.
+Ritgerðin var skrifuð á Íslensku
 
 ----
 
@@ -16,6 +17,7 @@ Við erum að fjalla um leik sem heitir "The Elder Scrolls V: Skyrim". Það er 
 ###Upplýsingar um Skyrim:
     • Gefin út 11.11.2011
     • Miðað að fólki á aldrinum 16-30 en er spilaður af fólki á öllum aldri.
+    • Leikurinn er flokkaður sem "Action Role Playing Game"
     • Skyrim vann 4 "goty" vinninga sem þýðir "game of the year" eða leikur ársins.
     • Stærstu baksögu (Lore) í tölvuleik og líklega annað sæti af öllum sögum (Star Wars nr1 auðvitað).
     • 
