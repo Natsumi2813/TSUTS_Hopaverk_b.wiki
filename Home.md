@@ -21,7 +21,6 @@ Ritgerðin var skrifuð á Íslensku
     • Skyrim vann 4 "goty" vinninga sem þýðir "game of the year" eða leikur ársins.
     • Stærstu baksögu (Lore) í tölvuleik og líklega annað sæti
       af öllum sögum (Star Wars nr1 auðvitað).
-    • 
 ***
 
 ###Mætingar [M] = Mættur | [V] = Veikur: 
